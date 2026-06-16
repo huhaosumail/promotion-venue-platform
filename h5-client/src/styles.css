@@ -1,0 +1,265 @@
+:root {
+  color: #0f172a;
+  background: #f4f6fb;
+  font-family: -apple-system, BlinkMacSystemFont, "PingFang SC", sans-serif;
+}
+
+* { box-sizing: border-box; }
+body { margin: 0; }
+
+.app {
+  width: 100%;
+  max-width: 420px;
+  margin: 0 auto;
+  padding: calc(env(safe-area-inset-top) + 10px) 10px calc(env(safe-area-inset-bottom) + 14px);
+}
+
+.top h1 {
+  margin: 0;
+  font-size: 20px;
+}
+
+.top p {
+  margin: 4px 0 10px;
+  color: #64748b;
+  font-size: 12px;
+}
+
+.panel, .result, .placeholder {
+  background: #fff;
+  border: 1px solid #e2e8f0;
+  border-radius: 12px;
+  padding: 10px;
+  margin-bottom: 10px;
+}
+
+label {
+  display: block;
+  margin-bottom: 8px;
+  font-size: 12px;
+  color: #334155;
+  font-weight: 700;
+}
+
+input, select, button {
+  width: 100%;
+  margin-top: 4px;
+  border: 1px solid #cbd5e1;
+  border-radius: 10px;
+  padding: 9px;
+  font-size: 14px;
+}
+
+button {
+  border: none;
+  background: #2563eb;
+  color: #fff;
+  font-weight: 700;
+}
+
+button:disabled { opacity: 0.6; }
+
+.events {
+  margin-top: 8px;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 8px;
+}
+
+.error {
+  color: #dc2626;
+  margin: 8px 0 0;
+  font-size: 12px;
+}
+
+.event-msg {
+  margin: 8px 0 0;
+  color: #475569;
+  font-size: 12px;
+}
+
+.page-info p {
+  margin: 0 0 3px;
+  font-size: 12px;
+}
+
+.placeholder {
+  text-align: center;
+  color: #64748b;
+  font-size: 13px;
+}
+
+/* shared renderer styles */
+.venue-shell {
+  border-radius: 16px;
+  overflow: hidden;
+  background: #f8fafc;
+}
+
+.venue-top {
+  color: #fff;
+  padding: 12px;
+}
+
+.venue-top h3 {
+  margin: 0;
+  font-size: 16px;
+}
+
+.venue-content {
+  padding: 10px;
+  display: grid;
+  gap: 10px;
+}
+
+.venue-floor {
+  background: #fff;
+  border-radius: 12px;
+  padding: 10px;
+  border: 1px solid #f1f5f9;
+}
+
+.venue-hero {
+  background: linear-gradient(135deg, #ff4d6d, #ff758f);
+  color: #fff;
+}
+
+.venue-hero-title { font-size: 17px; font-weight: 800; }
+.venue-hero-sub { margin-top: 4px; font-size: 12px; }
+
+.venue-chip-row {
+  margin-top: 8px;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+}
+
+.venue-chip {
+  font-size: 10px;
+  background: rgba(255, 255, 255, 0.25);
+  padding: 3px 8px;
+  border-radius: 999px;
+}
+
+.venue-floor-head h4 { margin: 0 0 8px; font-size: 13px; }
+
+.venue-coupon-list {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 6px;
+}
+
+.venue-coupon {
+  border: 1px dashed #fb7185;
+  background: #fff1f2;
+  border-radius: 8px;
+  color: #9f1239;
+  text-align: left;
+  padding: 6px;
+}
+
+.venue-coupon strong { display: block; font-size: 11px; }
+.venue-coupon em { display: block; margin-top: 2px; font-size: 10px; font-style: normal; }
+.venue-coupon span { font-size: 10px; }
+.venue-coupon small { display: block; margin-top: 2px; font-size: 9px; opacity: 0.8; }
+
+.venue-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 8px;
+}
+
+.venue-product-card {
+  background: #fff;
+  border: 1px solid #e2e8f0;
+  border-radius: 10px;
+  text-align: left;
+  padding: 6px;
+}
+
+.venue-thumb {
+  height: 62px;
+  border-radius: 8px;
+  background: linear-gradient(120deg, #fca5a5, #bfdbfe);
+}
+
+.venue-product-card p {
+  margin: 6px 0 2px;
+  font-size: 11px;
+  color: #334155;
+}
+
+.venue-product-card strong {
+  color: #dc2626;
+  font-size: 12px;
+}
+
+.venue-item-tag {
+  margin-top: 4px;
+  display: inline-block;
+  font-size: 9px;
+  color: #7c2d12;
+  background: #ffedd5;
+  border-radius: 999px;
+  padding: 2px 6px;
+}
+
+.venue-item-sku,
+.venue-item-url {
+  display: block;
+  font-size: 9px;
+  color: #64748b;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.venue-tab-bar {
+  display: flex;
+  gap: 6px;
+}
+
+.venue-tab-bar button {
+  background: #e2e8f0;
+  color: #334155;
+  font-size: 11px;
+  border-radius: 999px;
+  padding: 5px 8px;
+}
+
+.venue-tab-bar button.active {
+  background: #2563eb;
+  color: #fff;
+}
+
+.venue-tab-items {
+  margin-top: 8px;
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 6px;
+}
+
+.venue-tab-items button {
+  border: 1px solid #e2e8f0;
+  background: #fff;
+  color: #334155;
+  font-size: 11px;
+  padding: 4px 5px;
+}
+
+.venue-note {
+  color: #334155;
+  font-size: 12px;
+}
+
+.venue-bottom {
+  height: 42px;
+  border-top: 1px solid #e2e8f0;
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  align-items: center;
+  text-align: center;
+  font-size: 11px;
+  color: #475569;
+  background: #fff;
+}

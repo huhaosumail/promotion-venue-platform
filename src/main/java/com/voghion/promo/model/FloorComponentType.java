@@ -1,0 +1,13 @@
+package com.voghion.promo.model;
+
+public enum FloorComponentType {
+    PRODUCT_FLOOR,
+    COUPON_FLOOR,
+    IMAGE_HOTZONE_FLOOR,
+    FEED_STREAM_FLOOR,
+    MULTI_TAB_FLOOR,
+    COUNTDOWN_FLOOR,
+    RICH_TEXT_FLOOR,
+    CUSTOM_THIRD_PARTY_FLOOR,
+    CANVAS_LAYOUT_FLOOR
+}
